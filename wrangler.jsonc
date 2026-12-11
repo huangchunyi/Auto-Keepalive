@@ -3,6 +3,8 @@
   "main": "worker v1.4.0.js",
   "compatibility_date": "2026-12-11",
   "keep_vars": true,
+  "workers_dev": true,
+  "preview_urls": false,
   "kv_namespaces": [{ "binding": "DB", "id": "0c90a4d7f13c4f57a7026287952d7aa0" }],
   "triggers": { "crons": ["*/5 * * * *"] }
 }
